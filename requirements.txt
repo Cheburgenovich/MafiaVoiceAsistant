@@ -1,0 +1,4 @@
+vosk==0.3.45
+sounddevice==0.5.1
+webrtcvad-wheels==2.0.14
+pygame==2.6.1
